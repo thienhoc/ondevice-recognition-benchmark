@@ -33,7 +33,7 @@ DEFAULT_GATES = {
     "min_usable_rate": 0.80,
     "min_acceptance": {"brand": 0.85, "product_name": 0.85, "category": 0.85},
     "max_hallucination_rate": 0.02,   # unsupported expiry/PAO values are treated as unsafe
-    "max_latency_p90_ms": 8000,       # phần AI on-device; capture→review tổng < 12s (Spike §6)
+    "max_latency_p90_ms": 8000,       # suggested on-device inference ceiling; tune with your own dataset
     "soft_match_jaccard": 0.60,
 }
 
@@ -266,7 +266,7 @@ def render(r, passed, checks, gates):
     L.append("-" * 64)
     L.append(f"==> GATE TỔNG: {'PASS' if passed else 'FAIL'}")
     if not passed:
-        L.append("    (FAIL = chưa đạt ngưỡng đề xuất; sửa prompt/capture/schema rồi đo lại — Spike §6)")
+        L.append("    (FAIL = below the suggested threshold; revise capture/schema and measure again)")
     L.append("=" * 64)
     return "\n".join(L)
 
@@ -275,7 +275,7 @@ def main():
     ap = argparse.ArgumentParser(description="Wi Studio Open Lab recognition benchmark scorer (stdlib-only)")
     ap.add_argument("predictions", help="predictions.json (mảng output từ OnDeviceRecognizer)")
     ap.add_argument("ground_truth", help="ground_truth.csv (do người nhập)")
-    ap.add_argument("--gates", help="gates.json override (mặc định = Spike §6)", default=None)
+    ap.add_argument("--gates", help="optional gates.json override", default=None)
     ap.add_argument("--out", help="ghi summary JSON ra file", default=None)
     args = ap.parse_args()
 
