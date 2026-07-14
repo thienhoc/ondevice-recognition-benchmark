@@ -1,0 +1,13 @@
+{
+  "_note": "These are starter thresholds, not universal truth. Replace them with domain-specific evidence before using them as a release gate.",
+  "_provenance": "Wi Studio Open Lab public starter fixture; edit this file or pass --gates to evaluate another threshold set.",
+  "min_usable_rate": 0.80,
+  "min_acceptance": {
+    "brand": 0.85,
+    "product_name": 0.85,
+    "category": 0.85
+  },
+  "max_hallucination_rate": 0.02,
+  "max_latency_p90_ms": 8000,
+  "soft_match_jaccard": 0.60
+}

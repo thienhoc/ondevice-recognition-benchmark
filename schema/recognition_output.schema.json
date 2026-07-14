@@ -1,0 +1,38 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Wi Studio Open Lab Recognition Benchmark — Prediction Record",
+  "description": "One item in predictions.json. A runner emits an array of records and score.py consumes it. If a field is not visibly supported by the input, return null instead of inventing a value.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["image_id", "photo_mode", "fields", "latency_ms"],
+    "properties": {
+      "image_id": {"type": "string", "description": "Khớp với cột image_id trong ground_truth.csv"},
+      "photo_mode": {"enum": ["single", "multi"], "description": "Whether the record came from one image or a guided multi-photo run."},
+      "device": {"type": "string", "description": "Optional device identifier for comparing runs."},
+      "os_version": {"type": "string", "description": "Optional operating-system version."},
+      "model": {"type": "string", "description": "VD foundation-models-on-device, vision-ocr+fm"},
+      "fields": {
+        "type": "object",
+        "properties": {
+          "brand": {"type": ["string", "null"]},
+          "product_name": {"type": ["string", "null"]},
+          "variant": {"type": ["string", "null"]},
+          "category": {"type": ["string", "null"], "description": "A non-clinical organizer category."},
+          "size": {"type": ["string", "null"]},
+          "purpose": {"type": ["string", "null"], "description": "Công năng mức tổ chức kho"},
+          "printed_expiry": {"type": ["string", "null"], "description": "YYYY-MM-DD hoặc null"},
+          "pao_months": {"type": ["number", "null"]}
+        }
+      },
+      "confidence": {
+        "type": "object",
+        "description": "Optional 0..1 confidence values for each extracted field.",
+        "additionalProperties": {"type": "number", "minimum": 0, "maximum": 1}
+      },
+      "latency_ms": {"type": "number", "description": "Chụp xong -> có kết quả, đo trên thiết bị. Ca lỗi: 0."},
+      "battery_pct_delta": {"type": ["number", "null"], "description": "Tuỳ chọn, đo riêng theo MeasurementRunbook"},
+      "error": {"type": ["string", "null"], "description": "null nếu thành công"}
+    }
+  }
+}

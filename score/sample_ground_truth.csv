@@ -1,0 +1,9 @@
+image_id,brand,product_name,variant,category,size,purpose,printed_expiry,pao_months,expiry_visible,pao_visible
+img001,La Roche-Posay,Effaclar Duo+,,skincare,40ml,giảm mụn,2026-12-31,12,yes,yes
+img002,CeraVe,Foaming Cleanser,,skincare,236ml,làm sạch,,12,no,yes
+img003,DHC,Vitamin C,,supplement,60 viên,bổ sung vitamin,2027-05-31,,yes,no
+img004,Innisfree,Green Tea Seed Serum,,skincare,80ml,dưỡng ẩm,,,no,no
+img005,Blackmores,Fish Oil 1000,,supplement,400 viên,bổ sung omega,2026-08-31,,yes,no
+img006,Anessa,Perfect UV Sunscreen,Gold,skincare,60ml,chống nắng,2026-10-31,12,yes,yes
+img007,The Ordinary,Niacinamide 10%,,skincare,30ml,dưỡng da,,12,no,yes
+img008,Vinamilk,ColosGold,,supplement,800g,sữa bột,2026-09-30,,yes,no

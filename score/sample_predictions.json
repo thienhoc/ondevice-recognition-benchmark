@@ -1,0 +1,81 @@
+[
+  {
+    "image_id": "img001",
+    "photo_mode": "multi",
+    "fields": {"brand": "La Roche Posay", "product_name": "Effaclar Duo Plus", "variant": null,
+               "category": "skincare", "size": "40 ml", "purpose": "giảm mụn",
+               "printed_expiry": "2026-12-31", "pao_months": 12},
+    "confidence": {"brand": 0.97, "product_name": 0.88, "category": 0.93, "size": 0.9,
+                   "printed_expiry": 0.82, "pao_months": 0.8},
+    "latency_ms": 5200, "error": null
+  },
+  {
+    "image_id": "img002",
+    "photo_mode": "multi",
+    "fields": {"brand": "CeraVe", "product_name": "Foaming Cleanser", "variant": null,
+               "category": "skincare", "size": "236ml", "purpose": "làm sạch",
+               "printed_expiry": null, "pao_months": 12},
+    "confidence": {"brand": 0.96, "product_name": 0.91, "category": 0.94, "size": 0.89,
+                   "printed_expiry": 0.0, "pao_months": 0.77},
+    "latency_ms": 6100, "error": null
+  },
+  {
+    "image_id": "img003",
+    "photo_mode": "multi",
+    "fields": {"brand": "DHC", "product_name": "Vitamin C", "variant": null,
+               "category": "supplement", "size": "60 viên", "purpose": "bổ sung vitamin",
+               "printed_expiry": "2027-05-31", "pao_months": null},
+    "confidence": {"brand": 0.92, "product_name": 0.85, "category": 0.9, "size": 0.86,
+                   "printed_expiry": 0.79, "pao_months": 0.0},
+    "latency_ms": 4800, "error": null
+  },
+  {
+    "image_id": "img004",
+    "photo_mode": "multi",
+    "fields": {"brand": "Innisfree", "product_name": "Green Tea Seed Serum", "variant": null,
+               "category": "skincare", "size": "80ml", "purpose": "dưỡng ẩm",
+               "printed_expiry": "2026-01-01", "pao_months": null},
+    "confidence": {"brand": 0.95, "product_name": 0.9, "category": 0.92, "size": 0.88,
+                   "printed_expiry": 0.41, "pao_months": 0.0},
+    "latency_ms": 5500, "error": null
+  },
+  {
+    "image_id": "img005",
+    "photo_mode": "single",
+    "fields": {"brand": "Blackmores", "product_name": "Fish Oil 1000", "variant": null,
+               "category": "supplement", "size": "400 viên", "purpose": "bổ sung omega",
+               "printed_expiry": "2026-08-31", "pao_months": null},
+    "confidence": {"brand": 0.94, "product_name": 0.87, "category": 0.91, "size": 0.84,
+                   "printed_expiry": 0.8, "pao_months": 0.0},
+    "latency_ms": 3100, "error": null
+  },
+  {
+    "image_id": "img006",
+    "photo_mode": "single",
+    "fields": {"brand": "Anessa", "product_name": "Perfect UV Sunscreen", "variant": "Gold",
+               "category": "skincare", "size": "60ml", "purpose": "chống nắng",
+               "printed_expiry": "2025-10-31", "pao_months": 12},
+    "confidence": {"brand": 0.93, "product_name": 0.86, "category": 0.9, "size": 0.85,
+                   "printed_expiry": 0.6, "pao_months": 0.78},
+    "latency_ms": 2900, "error": null
+  },
+  {
+    "image_id": "img007",
+    "photo_mode": "single",
+    "fields": {"brand": "The Ordinary", "product_name": "Niacinamide 10%", "variant": null,
+               "category": "skincare", "size": "30ml", "purpose": "dưỡng da",
+               "printed_expiry": null, "pao_months": 12},
+    "confidence": {"brand": 0.95, "product_name": 0.92, "category": 0.93, "size": 0.9,
+                   "printed_expiry": 0.0, "pao_months": 0.79},
+    "latency_ms": 3300, "error": null
+  },
+  {
+    "image_id": "img008",
+    "photo_mode": "single",
+    "fields": {"brand": null, "product_name": null, "variant": null,
+               "category": null, "size": null, "purpose": null,
+               "printed_expiry": null, "pao_months": null},
+    "confidence": {},
+    "latency_ms": 0, "error": "low_light_no_text"
+  }
+]

@@ -1,0 +1,8 @@
+image_id,brand,product_name,variant,category,size,purpose,printed_expiry,pao_months,expiry_visible,pao_visible
+# Xoá các dòng bắt đầu bằng # trước khi chạy. Mỗi dòng = 1 sản phẩm thật.
+# image_id: tên file ảnh (không cần đuôi). Với multi-photo, dùng cùng image_id cho cụm ảnh.
+# expiry_visible / pao_visible: yes = THỰC SỰ in & đọc được trên ảnh; no = không thấy.
+#   -> scores a hallucination: GT=no but the model returns a value.
+# Field không áp dụng để trống. printed_expiry dạng YYYY-MM-DD. pao_months là số.
+img001,La Roche-Posay,Effaclar Duo+,,skincare,40ml,giảm mụn,2026-12-31,12,yes,yes
+img002,CeraVe,Foaming Cleanser,,skincare,236ml,làm sạch,,12,no,yes

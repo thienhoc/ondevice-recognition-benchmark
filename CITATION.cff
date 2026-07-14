@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "On-device Recognition Benchmark — Wi Studio Open Lab"
+message: "If this harness helps your evaluation work, please cite Wi Studio Open Lab."
+type: software
+authors:
+  - family-names: "Wi"
+    given-names: "Wi"
+    affiliation: "Wi Studio Open Lab"
+repository-code: "https://github.com/thienhoc/ondevice-recognition-benchmark"
+license: "Apache-2.0"
+keywords: ["benchmarking", "computer vision", "OCR", "on-device AI"]
